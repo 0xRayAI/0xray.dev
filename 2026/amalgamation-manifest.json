@@ -1,0 +1,130 @@
+{
+  "seats": [
+    {
+      "id": "blaze-sc:bity",
+      "fleetId": "blaze-sc",
+      "slug": "bity",
+      "image": "/2026/assets/portraits/bity.png",
+      "imageSha256": "fd2f1ab8de69d0c09e35e864a8e238f1969f883d23fd1352d2ac7b76f8a9887b"
+    },
+    {
+      "id": "blaze-sc:blinky",
+      "fleetId": "blaze-sc",
+      "slug": "blinky",
+      "image": "/2026/assets/portraits/blinky.png",
+      "imageSha256": "3fbd724ee3f85172c1fcec9e0022d1f9a73edd1dfaf5048c8dda927b3d5f8735"
+    },
+    {
+      "id": "blaze-sc:car-scout",
+      "fleetId": "blaze-sc",
+      "slug": "car-scout",
+      "image": "/2026/assets/portraits/car-scout.png",
+      "imageSha256": "8a731a47941ee26ce312886d556abbd96be48ceaf78f1cb4178e48f29929b556"
+    },
+    {
+      "id": "blaze-sc:critic",
+      "fleetId": "blaze-sc",
+      "slug": "critic",
+      "image": "/2026/assets/portraits/critic.png",
+      "imageSha256": "b3e5b91b80adc4ef6e6a4c25744478e5c864e9fff56bca9868c72c07cc5641f8"
+    },
+    {
+      "id": "blaze-sc:forge",
+      "fleetId": "blaze-sc",
+      "slug": "forge",
+      "image": "/2026/assets/portraits/forge.png",
+      "imageSha256": "4102122887b085aa4cec0f3ac8cb1311e7fd4fdbe4ff35a7ccadf1d39f55f8e1"
+    },
+    {
+      "id": "blaze-sc:herald",
+      "fleetId": "blaze-sc",
+      "slug": "herald",
+      "image": "/2026/assets/portraits/herald.png",
+      "imageSha256": "aa616126558d4af53e565ce079c36799bf7705ed0f1e05ea8276e06c26dac898"
+    },
+    {
+      "id": "blaze-sc:magnet",
+      "fleetId": "blaze-sc",
+      "slug": "magnet",
+      "image": "/2026/assets/portraits/magnet.png",
+      "imageSha256": "a359624d4a7d5fcadd948d7f753f692e3aa246c77db8daf2ed61c11c976be43b"
+    },
+    {
+      "id": "blaze-sc:mill",
+      "fleetId": "blaze-sc",
+      "slug": "mill",
+      "image": "/2026/assets/portraits/mill.png",
+      "imageSha256": "055d9ba76311d90a438ed4d9e2236a89812c99e269bd77a07a686b1163764592"
+    },
+    {
+      "id": "blaze-sc:near",
+      "fleetId": "blaze-sc",
+      "slug": "near",
+      "image": "/2026/assets/portraits/near.png",
+      "imageSha256": "0015add0a2f06b9717f06d6bf9f83dd2de0803cef016f7477ac55e15b4a2e748"
+    },
+    {
+      "id": "blaze-sc:nibbler",
+      "fleetId": "blaze-sc",
+      "slug": "nibbler",
+      "image": "/2026/assets/portraits/nibbler.png",
+      "imageSha256": "e28870aa0707cb8e94544ad6a3a5dfc4b92115dac4f83c643fc4659a9c1fdb9e"
+    },
+    {
+      "id": "blaze-sc:risk",
+      "fleetId": "blaze-sc",
+      "slug": "risk",
+      "image": "/2026/assets/portraits/risk.png",
+      "imageSha256": "1840db2b6c6a03978568bd253ea09ae680df5de38691f6330677ba1bc8878cd3"
+    },
+    {
+      "id": "blaze-sc:runner",
+      "fleetId": "blaze-sc",
+      "slug": "runner",
+      "image": "/2026/assets/portraits/runner.png",
+      "imageSha256": "6a336e00dd98bbf283281ac49a42b5bbf97e283bbe807ccda716f3bb1cfc1a1d"
+    },
+    {
+      "id": "blaze-sc:scout",
+      "fleetId": "blaze-sc",
+      "slug": "scout",
+      "image": "/2026/assets/portraits/scout.png",
+      "imageSha256": "64fb8febc7de149503bd58f1835707fa2735b6b6a7db107ad37724a326052f84"
+    },
+    {
+      "id": "blaze-sc:sound",
+      "fleetId": "blaze-sc",
+      "slug": "sound",
+      "image": "/2026/assets/portraits/sound.png",
+      "imageSha256": "f74ce331878d574e0fd09360a85e5203781a365c0e348ffeb545d1cd38090a93"
+    },
+    {
+      "id": "blaze-sc:sync",
+      "fleetId": "blaze-sc",
+      "slug": "sync",
+      "image": "/2026/assets/portraits/sync.png",
+      "imageSha256": "896cb47cf839597f5849e155baac76fabf882269e24876c729946c058e8b7da2"
+    }
+  ],
+  "collage": {
+    "jpg": "/2026/assets/fleet-collage-2026.jpg",
+    "dimensions": {
+      "width": 2704,
+      "height": 1754
+    },
+    "seats": 15,
+    "grid": "5x3",
+    "sha256": "7711d0c774bb72b2529db89061312205d55a6ad030ec820615229432454dbd0b"
+  },
+  "media": [],
+  "fleets_present": [
+    "blaze-sc"
+  ],
+  "missing_fleets": [
+    "xray-ai",
+    "arch1"
+  ],
+  "bundle_root": null,
+  "builderCodeHash": null,
+  "source_note": "Self-hosted 15-seat Blaze SC portraits and 2704x1754 fleet collage under /assets/. Ready for Wave-1 amalgamation drops."
+}
